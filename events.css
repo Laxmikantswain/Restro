@@ -1,0 +1,186 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f1ec;
+    color:#222;
+}
+
+/* Navbar */
+.navbar{
+    width:100%;
+    background:#1b0f0b;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#fff;
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+nav a:hover,
+.active{
+    color:#d79b37;
+}
+
+.btn{
+    background:#d79b37;
+    border:none;
+    padding:12px 24px;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:90px 20px 70px;
+}
+
+.small-title{
+    color:#c65b37;
+    letter-spacing:4px;
+    margin-bottom:10px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+    color:#2d1b16;
+}
+
+.hero-text{
+    width:60%;
+    margin:auto;
+    font-size:18px;
+    line-height:32px;
+    color:#555;
+}
+
+/* Event Section */
+.event-section{
+    width:85%;
+    margin:40px auto 70px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.event-card{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-8px);
+}
+
+.event-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.event-info{
+    padding:25px;
+}
+
+.event-info h2{
+    margin-bottom:15px;
+    color:#c7442e;
+}
+
+.event-info p{
+    color:#555;
+    line-height:28px;
+    margin-bottom:20px;
+}
+
+.event-info button{
+    background:#c7442e;
+    color:#fff;
+    border:none;
+    padding:12px 24px;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+/* Booking Section */
+.booking{
+    background:#c7442e;
+    color:#fff;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.booking-content h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.booking-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.booking-content button{
+    background:#fff;
+    color:#c7442e;
+    border:none;
+    padding:14px 30px;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:4px;
+}
+
+/* Footer */
+footer{
+    background:#1b0f0b;
+    color:#fff;
+    padding:50px 20px 20px;
+}
+
+.footer-container{
+    width:85%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:30px;
+}
+
+.footer-container h3{
+    color:#d79b37;
+    margin-bottom:15px;
+}
+
+.footer-container p{
+    margin-bottom:10px;
+    color:#ddd;
+}
+
+.copy{
+    text-align:center;
+    color:#999;
+    border-top:1px solid #333;
+    padding-top:20px;
+}

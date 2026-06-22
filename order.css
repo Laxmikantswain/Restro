@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #111;
+    color: white;
+}
+
+/* Navbar */
+
+nav{
+    width: 100%;
+    background: #1b1b1b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo{
+    font-size: 30px;
+    color: orange;
+    font-weight: bold;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: orange;
+}
+
+.nav-btn{
+    padding: 10px 20px;
+    background: orange;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.nav-btn:hover{
+    background: orangered;
+}
+
+/* Hero */
+
+.hero{
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1{
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.hero-content p{
+    font-size: 20px;
+}
+
+/* Food Section */
+
+.food-section{
+    padding: 70px 8%;
+}
+
+.food-section h2{
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 50px;
+    color: orange;
+}
+
+.food-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 30px;
+}
+
+/* Food Card */
+
+.food-card{
+    background: #1f1f1f;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.food-card:hover{
+    transform: translateY(-10px);
+}
+
+.food-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-card h3{
+    margin-top: 15px;
+    font-size: 26px;
+}
+
+.food-card p{
+    color: orange;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+.food-card button{
+    margin-bottom: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: orangered;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.food-card button:hover{
+    background: orange;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    nav{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h1{
+        font-size: 40px;
+    }
+
+    .food-section h2{
+        font-size: 35px;
+    }
+}
